@@ -1,1 +1,3 @@
-# makalah-algeo
+# Grover Algorithm Simulation
+
+Makalah Algeo
